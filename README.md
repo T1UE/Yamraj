@@ -6,7 +6,7 @@ Please do not misuse this tool, this tool is made for educational purpose only. 
 ## Termux
 pkg install git -y
 
-git clone https://github.com/basant123u/Yamraj.git
+git clone https://github.com/t1ue/Yamraj.git
 
 cd Yamraj
 
