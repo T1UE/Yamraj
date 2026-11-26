@@ -4,12 +4,12 @@ Please do not misuse this tool, this tool is made for educational purpose only. 
 
 # Usage
 ## Termux
-pkg install git -y
+`pkg install git -y`
 
-git clone https://github.com/t1ue/Yamraj.git
+`git clone https://github.com/t1ue/Yamraj.git`
 
-cd Yamraj
+`cd Yamraj`
 
-bash setup.sh -y -y -y
+`bash setup.sh`
 
-bash start.sh
+`bash start.sh`
