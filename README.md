@@ -3,7 +3,7 @@ This is a SMS/OTP bombing tool, this tool is capable of sending thousands of SMS
 Please do not misuse this tool, this tool is made for educational purpose only. The developer will not be responsible for any misuse !!
 
 # Usage
-## Termux
+## Termux (Tested)
 `pkg install git -y`
 
 `git clone https://github.com/t1ue/Yamraj.git`
