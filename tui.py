@@ -3,6 +3,7 @@ from colorama import Fore
 import webbrowser
 import requests
 import sys
+import os
 import subprocess
 
 RED = Fore.RED
@@ -14,8 +15,10 @@ C = Fore.CYAN
 G = Fore.GREEN
 
 def clear():
-    subprocess.run("cls", shell=True)
-
+    if os.name == "nt": 
+        os.system("cls")
+    else:
+        os.system("clear")
 def check_connection():
     try:
          requests.get("https://www.namecheap.com/visual/font-generator/checkmarks/")
