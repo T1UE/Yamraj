@@ -13,3 +13,7 @@ Please do not misuse this tool, this tool is made for educational purpose only. 
 `bash setup.sh`
 
 `bash start.sh`
+
+## What's New
+1. I have fixed the servers which were not working, and added some more few servers.
+2. Currently this setup doesn't use threading, in the next version I will implement that
