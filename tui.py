@@ -58,8 +58,8 @@ def promotional():
         webbrowser.open("https://instagram.com/baysawnt")
 
     elif choice == "1":
-        webbrowser.open("https://youtube.com/@t1uex")
+        webbrowser.open("https://youtube.com/@t1uex", new=2)
         # clear()
     else:
-        webbrowser.open("https://xhamster46.com")
+        webbrowser.open("https://xhamster46.com", new=2)
 
