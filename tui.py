@@ -3,7 +3,7 @@ from colorama import Fore, Style, init
 import webbrowser
 import requests
 import sys
-import subprocess
+import os
 import os
 
 from rich.console import Console
@@ -24,8 +24,10 @@ C = Fore.CYAN
 G = Fore.GREEN
 
 def clear():
-    subprocess.run("cls", shell=True)
-
+    if os.name == "nt": 
+        os.system("cls")
+    else:
+        os.system("clear")
 def check_connection():
     try:
          requests.get("https://www.namecheap.com/visual/font-generator/checkmarks/")
@@ -67,10 +69,10 @@ def ascii_art():
 
 def promotional():
     choices = Text()
-    choices.append("    Support Us On:\n\n", style="bold white")
-    choices.append("    [0] ", style="bold white")
+    choices.append("Support Us On:\n\n", style="bold white")
+    choices.append("[0] ", style="bold white")
     choices.append("Instagram\n", style="bold green")
-    choices.append("    [1] ", style="bold white")
+    choices.append("[1] ", style="bold white")
     choices.append("Youtube\n", style="bold red")
     console.print(choices)
     choice = input("Choose from above to continue :")
@@ -81,7 +83,6 @@ def promotional():
     elif choice == "1":
         if os.system("xdg-open https://youtube.com/@t1uex") != 0:
             webbrowser.open("https://youtube.com/@t1uex")
-            
         # clear()
     else:
         if os.system("xdg-open https://xhamster46.com") != 0:
