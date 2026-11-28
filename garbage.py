@@ -248,7 +248,7 @@ def anantapi(target):
 
     try:
         response = requests.post(url=url, headers=headers, json=json_data, timeout=5)
-        if response.status_code == 200:
+        if response.status_code == 201:
             return "[Anant] Otp sent successfully", -1
         else:
             return "[Anant] Otp didn't sent", 0

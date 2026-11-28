@@ -1,9 +1,19 @@
 #Terminal User Interface
-from colorama import Fore
+from colorama import Fore, Style, init
 import webbrowser
 import requests
 import sys
 import subprocess
+import os
+
+from rich.console import Console
+from rich.text import Text
+from rich.panel import Panel
+from rich.align import Align
+
+console = Console()
+
+init()
 
 RED = Fore.RED
 GREEN = Fore.GREEN
@@ -27,36 +37,53 @@ def check_connection():
 
 def ascii_art():
     print(f"""
-    {RED}
-    ██  ██ ▄████▄ ██▄  ▄██ █████▄  ▄████▄    ██
-    ▀██▀  ██▄▄██ ██ ▀▀ ██ ██▄▄██▄ ██▄▄██    ██
-    ██   ██  ██ ██    ██ ██   ██ ██  ██ ████▀
-    {CYAN}──────────────────────────────────────────
-    {GREEN}                v1.3
-    """)
-    print(f"""{C}
-    +----------------------------------+
-    | {Y}Author    : {G}Basantt{C}               |
-    | {Y}Instagram : {G}baysawnt{C}         |
-    +----------------------------------+
-    {Fore.RESET}""")
+{RED}
+██  ██ ▄████▄ ██▄  ▄██ █████▄  ▄████▄    ██
+ ▀██▀  ██▄▄██ ██ ▀▀ ██ ██▄▄██▄ ██▄▄██    ██
+  ██   ██  ██ ██    ██ ██   ██ ██  ██ ████▀
+{CYAN}──────────────────────────────────────────
+{GREEN}                            v1.3.1
+""")
+
+    content = Text()
+
+    content.append("Author", style="bold red")
+    content.append("    : ", style="bold yellow")
+    content.append("Basantt", style="bold green")
+
+    content.append("\n")
+
+    content.append("Instagram", style="bold red")
+    content.append(" : ", style="bold yellow")
+    content.append("baysawnt", style="bold green")
+
+    panel = Panel(
+        Align.center(content),
+        width=40,
+        padding=(0, 1)
+    )
+
+    console.print(panel)
 
 def promotional():
-    choices = f"""
-    Support Us On:
-
-    [0] {G}Instagram
-    [1] {RED}Youtube
-    {Fore.RESET}
-    """
-    print(choices)
+    choices = Text()
+    choices.append("    Support Us On:\n\n", style="bold white")
+    choices.append("    [0] ", style="bold white")
+    choices.append("Instagram\n", style="bold green")
+    choices.append("    [1] ", style="bold white")
+    choices.append("Youtube\n", style="bold red")
+    console.print(choices)
     choice = input("Choose from above to continue :")
     if choice == "0":
-        webbrowser.open("https://instagram.com/baysawnt")
+        if os.system("xdg-open https://instagram.com/baysawnt") != 0:
+            webbrowser.open("https://instagram.com/baysawnt")
 
     elif choice == "1":
-        webbrowser.open("https://youtube.com/@t1uex")
+        if os.system("xdg-open https://youtube.com/@t1uex") != 0:
+            webbrowser.open("https://youtube.com/@t1uex")
+            
         # clear()
     else:
-        webbrowser.open("https://xhamster46.com")
+        if os.system("xdg-open https://xhamster46.com") != 0:
+            webbrowser.open("https://xhamster46.com")
 

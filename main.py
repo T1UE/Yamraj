@@ -1,6 +1,9 @@
 from garbage import tatacarapi, tataneuapi, amityapi, shardaapi, anantapi
 from tui import ascii_art, check_connection, clear, promotional
 import time
+from rich.console import Console
+
+console = Console()
 
 class SmsBomber:
     def __init__(self):
@@ -50,7 +53,8 @@ bomb = SmsBomber()
 target = input("Enter target mobile number (without +91) :")
 count = int(input("Enter number of sms to send (max=10,000) :"))
 clear()
-print("Bombing in progress..")
+
+console.print("[bold red]Bombing in progress..[/bold red]")
 sms = 0
 while count > sms:
     time.sleep(1)
