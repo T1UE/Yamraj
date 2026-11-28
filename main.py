@@ -58,36 +58,39 @@ console.print("[bold red]Bombing in progress..[/bold red]")
 sms = 0
 while count > sms:
     time.sleep(1)
-    bomb.api1(target)
-    bomb.api2(target)
-    bomb.api3(target)
-    bomb.api4(target)
-    bomb.api5(target)
     #1
+    bomb.api1(target)
     if tatacar_response[1] == 0:
-        count = count
+            count = count
     else:
         sms = sms + 1
+
+    bomb.api2(target)
     #2
     if tataneu_response[1] == 0:
         count = count
     else:
         sms = sms + 1
+    bomb.api3(target)
     #3
     if amity_response[1] == 0:
         count = count
     else:
         sms = sms + 1
+    bomb.api4(target)
     #4
     if sharda_response[1] == 0:
         count = count
     else:
         sms = sms + 1
+    bomb.api5(target)
     #5
     if anant_response[1] == 0:
         count = count
     else:
         sms = sms + 1
+
+
     
     
     
