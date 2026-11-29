@@ -4,28 +4,12 @@ Please do not misuse this tool, this tool is made for educational purpose only. 
 
 # Usage
 ## Termux (Tested)
-`pkg install git -y`
+`apt update`
 
-`git clone https://github.com/t1ue/Yamraj.git`
+`apt upgrade`
 
-`cd Yamraj`
+`pkg install python`
 
-`bash setup.sh`
-
-`bash start.sh`
-
-## Linux
-`pkg install git -y`
-
-`git clone https://github.com/t1ue/Yamraj.git`
-
-`cd Yamraj`
-
-`bash setup.sh`
-
-`bash start.sh`
-
-## Windows
 `pkg install git -y`
 
 `git clone https://github.com/t1ue/Yamraj.git`
