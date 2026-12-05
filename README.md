@@ -1,4 +1,7 @@
 # Yamraj
+
+Tutorial : [YouTube](https://youtu.be/l5TkQaY9TpQ)
+
 This is a SMS/OTP bombing tool, this tool is capable of sending thousands of SMS to the target.
 Please do not misuse this tool, this tool is made for educational purpose only. The developer will not be responsible for any misuse !!
 
